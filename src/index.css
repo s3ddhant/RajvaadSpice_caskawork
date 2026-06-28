@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", "Cormorant Garamond", serif;
+  --font-editorial: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-royal-burgundy: #3A0E12;
+  --color-dark-maroon: #4B1016;
+  --color-royal-gold: #D4AF37;
+  --color-antique-gold: #C89B3C;
+  --color-warm-ivory: #F8F2EA;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-royal-burgundy);
+    color: var(--color-warm-ivory);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom golden shimmer animations */
+@keyframes gold-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-text-shimmer {
+  background: linear-gradient(
+    90deg,
+    #C89B3C 0%,
+    #D4AF37 25%,
+    #F8F2EA 50%,
+    #D4AF37 75%,
+    #C89B3C 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: gold-shimmer 6s linear infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-royal-burgundy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-antique-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-royal-gold);
+}
+
+/* Glassmorphism utility */
+.glass-premium {
+  background: rgba(75, 16, 22, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-premium-strong {
+  background: rgba(58, 14, 18, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+/* Immersive UI Design Theme Classes */
+.gold-gradient {
+  background: linear-gradient(135deg, var(--color-royal-gold) 0%, var(--color-antique-gold) 100%);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, var(--color-royal-gold) 0%, #FFF 50%, var(--color-antique-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.foil-border {
+  position: relative;
+}
+
+.foil-border::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-royal-gold);
+  border-radius: 20px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, transparent 40%, rgba(0,0,0,0.6) 100%);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.ornament {
+  opacity: 0.15;
+  pointer-events: none;
+}
+

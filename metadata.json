@@ -1,0 +1,6 @@
+{
+  "name": "RAJVAAD",
+  "description": "Spices of Royal India - Handpicked, stone-ground premium spices crafted for extraordinary culinary experiences, carrying the heritage of royal kitchens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
